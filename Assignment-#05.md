@@ -110,4 +110,12 @@
 
 ![28](https://user-images.githubusercontent.com/112973688/197819736-85a28e51-2acd-463e-9f17-bb764f816864.png)
 
+19. 인터넷에서 영국 지도 다운받아 QGIS에 추가 후 조판에 추가
+
+![29](https://user-images.githubusercontent.com/112973688/197821193-a1095531-44c8-481f-af4f-0aed2991ec23.png)
+
+20.완성
+
+![30](https://user-images.githubusercontent.com/112973688/197821240-082900d5-8d1f-4198-9e07-409fd161d7a2.png)
+
 
